@@ -1,5 +1,3 @@
-# Git. Краткая справка.
-
 ## Установка
 ```
 sudo apt install git
